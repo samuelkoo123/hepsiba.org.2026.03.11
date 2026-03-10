@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Gowun Batang", serif;
+  --font-sans: "Noto Sans KR", sans-serif;
+  
+  --color-warm-bg: #fdfaf6;
+  --color-warm-accent: #5a5a40;
+  --color-warm-text: #2d2d2d;
+}
+
+body {
+  @apply bg-warm-bg text-warm-text font-sans antialiased;
+}
+
+h1, h2, h3, h4, .font-serif {
+  @apply font-serif tracking-tight;
+}
+
+
