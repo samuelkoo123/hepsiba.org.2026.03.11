@@ -5,6 +5,7 @@ export default function Navbar() {
     { name: '소개', href: '#about' },
     { name: '사역', href: '#ministry' },
     { name: 'AI 멘토', href: '#ai-mentor' },
+    { name: '재정 관리', href: 'https://cfs.hepsiba.org', external: true },
   ];
 
   return (
@@ -22,6 +23,8 @@ export default function Navbar() {
             <a 
               key={item.name} 
               href={item.href}
+              target={item.external ? "_blank" : undefined}
+              rel={item.external ? "noopener noreferrer" : undefined}
               className="text-sm font-medium hover:text-warm-accent transition-colors"
             >
               {item.name}
